@@ -1160,11 +1160,11 @@ nav{background:rgba(5,3,4,.72)!important;-webkit-backdrop-filter:blur(18px) satu
 @keyframes denouriGlow{from{transform:translate3d(0,0,0) scale(1);opacity:.65}to{transform:translate3d(-34px,26px,0) scale(1.12);opacity:1}}
 .hero h1{text-shadow:0 10px 44px rgba(212,175,106,.16)}
 .sensual-line{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(1.25rem,2.4vw,1.65rem);line-height:1.25;color:#f0d9a8;max-width:31rem;margin:18px 0 4px}
-.hero-photo{position:relative;overflow:hidden;border-radius:28px;animation:denouriFloat 7s ease-in-out infinite}
+.hero-photo{position:relative;border-radius:28px;animation:denouriFloat 7s ease-in-out infinite}
 @keyframes denouriFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 .hero-photo img{border:1px solid rgba(240,217,168,.38);box-shadow:0 34px 90px rgba(0,0,0,.68),0 0 54px rgba(212,175,106,.18)}
-.hero-photo:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 32%,rgba(255,246,220,.20) 48%,transparent 62%);transform:translateX(-120%);animation:denouriShine 6.5s ease-in-out infinite;pointer-events:none}
-@keyframes denouriShine{0%,58%{transform:translateX(-120%)}82%,100%{transform:translateX(120%)}}
+.hero-photo:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 32%,rgba(255,246,220,.20) 48%,transparent 62%);background-size:220% 100%;animation:denouriShine 6.5s ease-in-out infinite;pointer-events:none}
+@keyframes denouriShine{0%,58%{background-position:120% 0}82%,100%{background-position:-120% 0}}
 .glass,article{-webkit-backdrop-filter:blur(14px) saturate(135%);backdrop-filter:blur(14px) saturate(135%)}
 article{transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .45s,box-shadow .45s}
 article:hover{transform:translateY(-7px);border-color:rgba(240,217,168,.62)!important;box-shadow:0 26px 60px rgba(0,0,0,.58),0 0 34px rgba(212,175,106,.16)}
