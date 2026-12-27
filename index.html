@@ -392,7 +392,7 @@ img,select,input{max-width:100%}
   <section id="apartado">
     <div class="sec-head">
       <p class="kicker">Sistema de apartado</p>
-      <h2>Apártala con el <em>30%</em></h2>
+      <h2>Apártala con el <em>25%</em></h2>
       <p>Enganche del  25% y hasta mes y medio para liquidar en abonos. Al liquidar el 100% se entrega tu pieza con certificado de kilataje.</p>
     </div>
     <div class="panel glass">
@@ -641,7 +641,7 @@ function cardHTML(p){
     +'<div class="card-meta">'+p.size+' · '+p.sku+'</div>'
     +'<div class="price-row"><span class="price">'+fmt(p.price)+' <small>MXN</small></span>'
     +'<span class="stock'+(p.stock<=1?" low":"")+'">'+(p.stock>0?("Existencia: "+p.stock+(p.stock===1?" pieza":" piezas")):"Agotado")+'</span></div>'
-    +'<div class="apartado-line">Aparta con <strong>'+fmt(p.price*0.25)+'</strong> ( 25%) · mes y medio para liquidar</div>'
+    +'<div class="apartado-line">Aparta con <strong>'+fmt(p.price*0.25)+'</strong> (25%) · mes y medio para liquidar</div>'
     +'<div class="card-actions"><button type="button" class="add-btn'+(inCart?" added":"")+'" data-add="'+p.sku+'"'+(p.stock>0?"":" disabled")+'>'+(p.stock<=0?"Agotado":(inCart?"En tu carrito ✓":"Agregar"))+'</button>'
     +'<a class="wa-btn" href="'+waLink(pieceMsg(p))+'" target="_blank" rel="noopener" aria-label="Pedir '+esc(p.name)+' por WhatsApp">'+WA_ICON+'</a></div>'
     +'</div></article>';
@@ -686,7 +686,7 @@ function renderCart(){
   var total=cartTotal();
   var lines=Object.keys(cart).map(function(sku){var p=bySku(sku);return "• "+cart[sku]+" × "+p.name+" ("+p.sku+") oro "+p.karat+" "+p.size+" — "+fmt(p.price*cart[sku])+" MXN";});
   var msg="Hola DENOURI JOYERÍA, quiero pedir:\n"+lines.join("\n")+"\nTotal: "+fmt(total)+" MXN\nApartado 25% : "+fmt(total*0.25)+" MXN\n¿Me confirmas existencia y forma de pago?";
-  foot.innerHTML='<div class="tot-row"><span>Enganche apartado ( 25%)</span><span>'+fmt(total*0.25)+' MXN</span></div>'
+  foot.innerHTML='<div class="tot-row"><span>Enganche apartado (25%)</span><span>'+fmt(total*0.25)+' MXN</span></div>'
     +'<div class="tot-row grand"><span>Total</span><strong>'+fmt(total)+' MXN</strong></div>'
     +'<a class="btn btn-wa" href="'+waLink(msg)+'" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>'
     +'<p class="note">Pago efectivo, transferencia o tarjeta · Envío discreto asegurado</p>';
@@ -710,7 +710,7 @@ function openModal(sku){var p=bySku(sku);
     +'<p style="color:var(--muted);margin:8px 0">Oro 10k y 14k '+p.karat+' · '+p.size+'</p>'
     +'<div class="price-row"><span class="price" style="font-size:1.7rem">'+fmt(p.price)+' <small>MXN</small></span>'
     +'<span class="stock">Existencia: '+p.stock+(p.stock===1?" pieza":" piezas")+'</span></div>'
-    +'<p class="apartado-line" style="margin:12px 0">Aparta con <strong>'+fmt(p.price*0.25)+' MXN</strong> ( 25%) y liquida '+fmt(p.price*0.75)+' en mes y medio para liquidar.</p>'
+    +'<p class="apartado-line" style="margin:12px 0">Aparta con <strong>'+fmt(p.price*0.25)+' MXN</strong> (25%) y liquida '+fmt(p.price*0.75)+' en mes y medio para liquidar.</p>'
     +'<p style="color:var(--muted);font-size:.94rem">Antes de pagar recibes video real de tu pieza en mano y foto sobre la báscula gramera. Pago efectivo, transferencia o tarjeta; envío discreto asegurado a todo México.</p>'
     +'<div class="card-actions"><button type="button" class="add-btn" id="modalAdd">Agregar al carrito</button>'
     +'<a class="wa-btn" style="width:auto;padding:0 20px;gap:8px" href="'+waLink(pieceMsg(p))+'" target="_blank" rel="noopener">'+WA_ICON+' Pedir</a></div></div>';
